@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Mentira do Relatório</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game">
+    <section id="start-screen" class="screen active">
+      <p class="tag">Jogo ético interativo</p>
+      <h1>A Mentira do Relatório</h1>
+      <p class="intro">
+        Você trabalha em uma empresa e descobre que um colega alterou dados de um relatório importante.
+        Agora, suas escolhas vão mostrar que tipo de pessoa você foi nessa história.
+      </p>
+
+      <div class="info-grid">
+        <div>
+          <strong>Dilema</strong>
+          <span>Mentir para proteger alguém</span>
+        </div>
+        <div>
+          <strong>Duração</strong>
+          <span>aprox. 5 minutos</span>
+        </div>
+        <div>
+          <strong>Objetivo</strong>
+          <span>Refletir, não vencer</span>
+        </div>
+      </div>
+
+      <button id="start-btn" class="primary-btn">Começar história</button>
+    </section>
+
+    <section id="question-screen" class="screen">
+      <div class="top-bar">
+        <span id="progress-label">Pergunta 1 de 5</span>
+        <div class="progress">
+          <div id="progress-fill"></div>
+        </div>
+      </div>
+
+      <p id="scene" class="scene"></p>
+      <h2 id="question-title"></h2>
+
+      <div id="options" class="options"></div>
+
+      <p class="small-note">
+        Não existe resposta perfeita. Cada decisão revela uma prioridade moral.
+      </p>
+    </section>
+
+    <section id="result-screen" class="screen">
+      <p class="tag">Seu final foi...</p>
+      <h1 id="result-title"></h1>
+      <p id="result-subtitle" class="intro"></p>
+
+      <div class="result-card">
+        <h2>Consequência da sua jornada</h2>
+        <p id="result-description"></p>
+      </div>
+
+      <div class="result-card">
+        <h2>Reflexão final</h2>
+        <p id="result-reflection"></p>
+      </div>
+
+      <details class="choices-box">
+        <summary>Ver minhas escolhas</summary>
+        <ul id="choices-list"></ul>
+      </details>
+
+      <div class="actions">
+        <button id="restart-btn" class="secondary-btn">Jogar novamente</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Trabalho: dilema ético transformado em jogo interativo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
